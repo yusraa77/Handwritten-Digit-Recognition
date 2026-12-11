@@ -46,3 +46,10 @@ The model achieved approximately 99% validation accuracy during training. Perfor
 
 ## Author
 Yusraa Alahmari
+## Results and Visualizations
+
+### Training Accuracy and Loss
+![Training Results](training_results.png)
+
+### Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
